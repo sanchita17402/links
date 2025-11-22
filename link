@@ -1,0 +1,7 @@
+honeypot
+wget http://downloands.sourceforge.net/project/pentbox18realised/pentbox-1.8.tar.gz
+trivy
+wget https://github.com/aquasecurity/trivy/releases/download/v0.66.0/trivy_0.66.0_Linux-64bit.deb
+snaptube
+wget https://raw.githubusercontent.com/iBotPeaches/Apktool/master/scripts/linux/apktool
+wget https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_2.12.0.jar
